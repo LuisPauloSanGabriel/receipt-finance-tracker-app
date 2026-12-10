@@ -1,0 +1,259 @@
+/* =========================================================
+   Vaulta Design System — Adapted from Google Stitch Tokens
+   ========================================================= */
+
+:root,
+[data-bs-theme="light"] {
+  --ft-primary: #4648d4;
+  --ft-primary-hover: #383ab8;
+  --ft-primary-container: #6063ee;
+  --ft-primary-fixed: #e1e0ff;
+  --ft-secondary: #6b38d4;
+  --ft-secondary-fixed: #e9ddff;
+
+  --ft-surface: #f8f9ff;
+  --ft-surface-low: #eff4ff;
+  --ft-surface-container: #e5eeff;
+  --ft-surface-card: #ffffff;
+  --ft-nav-glass: rgba(248, 249, 255, 0.85);
+
+  --ft-text-primary: #0b1c30;
+  --ft-text-secondary: #464554;
+  --ft-border-subtle: rgba(199, 196, 215, 0.45);
+  --ft-card-shadow: 0 4px 20px -2px rgba(99, 102, 241, 0.07);
+
+  /* Soft Pastel Badges (Income & Expense) */
+  --ft-income-bg: #dcfce7;
+  --ft-income-text: #15803d;
+  --ft-expense-bg: #ffdad6;
+  --ft-expense-text: #93000a;
+  --ft-warning-bg: #fef3c7;
+  --ft-warning-text: #b45309;
+}
+
+[data-bs-theme="dark"] {
+  --ft-primary: #818cf8;
+  --ft-primary-hover: #6366f1;
+  --ft-primary-container: #4f46e5;
+  --ft-primary-fixed: rgba(99, 102, 241, 0.18);
+  --ft-secondary: #a78bfa;
+  --ft-secondary-fixed: rgba(139, 92, 246, 0.2);
+
+  --ft-surface: #0f111a;
+  --ft-surface-low: #161926;
+  --ft-surface-container: #1e2235;
+  --ft-surface-card: #181b28;
+  --ft-nav-glass: rgba(15, 17, 26, 0.85);
+
+  --ft-text-primary: #f1f5f9;
+  --ft-text-secondary: #94a3b8;
+  --ft-border-subtle: rgba(148, 163, 184, 0.14);
+  --ft-card-shadow: 0 6px 24px -4px rgba(0, 0, 0, 0.35);
+
+  /* Soft Dark-Adapted Pastel Badges */
+  --ft-income-bg: rgba(34, 197, 94, 0.18);
+  --ft-income-text: #86efac;
+  --ft-expense-bg: rgba(244, 63, 94, 0.2);
+  --ft-expense-text: #fda4af;
+  --ft-warning-bg: rgba(245, 158, 11, 0.2);
+  --ft-warning-text: #fcd34d;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--ft-surface);
+  color: var(--ft-text-primary);
+  transition: background-color 0.25s ease, color 0.25s ease;
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Soft Modern Cards */
+.ft-card {
+  background-color: var(--ft-surface-card);
+  border: 1px solid var(--ft-border-subtle);
+  border-radius: 1rem;
+  box-shadow: var(--ft-card-shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.25s ease;
+}
+
+.ft-card-highlight {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+}
+
+.ft-card-highlight::after {
+  content: '';
+  position: absolute;
+  right: -24px;
+  bottom: -24px;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.16) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* Primary Indigo Pill Button */
+.btn-ft-primary {
+  background-color: var(--ft-primary);
+  border-color: var(--ft-primary);
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 9999px;
+  box-shadow: 0 4px 14px rgba(70, 72, 212, 0.32);
+  transition: all 0.2s ease;
+}
+
+.btn-ft-primary:hover,
+.btn-ft-primary:focus {
+  background-color: var(--ft-primary-hover);
+  border-color: var(--ft-primary-hover);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+/* Icon Badges */
+.ft-icon-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+.ft-icon-primary {
+  background-color: var(--ft-primary-fixed);
+  color: var(--ft-primary);
+}
+
+.ft-icon-secondary {
+  background-color: var(--ft-secondary-fixed);
+  color: var(--ft-secondary);
+}
+
+.ft-icon-expense {
+  background-color: var(--ft-expense-bg);
+  color: var(--ft-expense-text);
+}
+
+/* Soft Pastel Pill Badges */
+.badge-pastel-income {
+  background-color: var(--ft-income-bg);
+  color: var(--ft-income-text);
+  font-weight: 600;
+  border-radius: 9999px;
+  padding: 0.35em 0.75em;
+}
+
+.badge-pastel-expense {
+  background-color: var(--ft-expense-bg);
+  color: var(--ft-expense-text);
+  font-weight: 600;
+  border-radius: 9999px;
+  padding: 0.35em 0.75em;
+}
+
+.badge-pastel-violet {
+  background-color: var(--ft-secondary-fixed);
+  color: var(--ft-secondary);
+  font-weight: 600;
+  border-radius: 9999px;
+  padding: 0.35em 0.75em;
+}
+
+/* Glassmorphic Top Navbar */
+.ft-top-navbar {
+  background-color: var(--ft-nav-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--ft-border-subtle);
+  height: 68px;
+}
+
+.ft-nav-link {
+  color: var(--ft-text-secondary);
+  font-weight: 500;
+  font-size: 0.925rem;
+  padding: 0.45rem 0.95rem;
+  border-radius: 9999px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.ft-nav-link:hover {
+  color: var(--ft-primary);
+  background-color: var(--ft-surface-low);
+}
+
+.ft-nav-link.active {
+  color: var(--ft-primary);
+  background-color: var(--ft-primary-fixed);
+  font-weight: 600;
+}
+
+/* Mobile Fixed Bottom Navigation (< 768px) */
+.ft-bottom-navbar {
+  background-color: var(--ft-nav-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid var(--ft-border-subtle);
+  box-shadow: 0 -4px 20px rgba(15, 23, 42, 0.06);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  height: 68px;
+}
+
+.ft-bottom-link {
+  color: var(--ft-text-secondary);
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 500;
+  gap: 2px;
+  min-width: 56px;
+  transition: color 0.2s ease;
+}
+
+.ft-bottom-link i {
+  font-size: 1.25rem;
+}
+
+.ft-bottom-link.active {
+  color: var(--ft-primary);
+  font-weight: 700;
+}
+
+/* Main Content Spacing for Fixed Bars */
+.ft-main-content {
+  padding-top: 88px;
+  padding-bottom: 96px;
+  min-height: 100vh;
+}
+
+@media (min-width: 768px) {
+  .ft-main-content {
+    padding-bottom: 40px;
+  }
+}
+
+/* Soft Banner Gradient */
+.ft-promo-banner {
+  background: linear-gradient(
+    90deg,
+    rgba(70, 72, 212, 0.09) 0%,
+    rgba(107, 56, 212, 0.09) 50%,
+    rgba(96, 99, 238, 0.09) 100%
+  );
+  border: 1px solid var(--ft-border-subtle);
+  border-radius: 1rem;
+}

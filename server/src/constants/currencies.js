@@ -1,0 +1,7 @@
+const SUPPORTED_CURRENCIES = ['PHP', 'USD', 'EUR', 'GBP', 'JPY', 'SGD'];
+const DEFAULT_CURRENCY = 'PHP';
+
+module.exports = {
+  SUPPORTED_CURRENCIES,
+  DEFAULT_CURRENCY,
+};
