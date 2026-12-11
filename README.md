@@ -1,9 +1,9 @@
 ```markdown
-# Vaulta — Personal Finance Tracker
+# Receipts! — Personal Finance Tracker
 
 A full-stack Personal Finance Tracker web application built with the **MERN stack** (MongoDB, Express.js, React.js, Node.js) and powered by **Redis** for high-speed caching and distributed rate limiting.
 
-Vaulta enables users to track income and expenses across multiple wallets/accounts, segregate liquid spendable funds from locked savings, enforce monthly category spending limits, monitor savings goals, automate recurring bills, export ledger data to CSV, and visualize financial trends with a live **Light & Dark Mode** interface.
+Receipts! enables users to track income and expenses across multiple wallets/accounts, segregate liquid spendable funds from locked savings, enforce monthly category spending limits, monitor savings goals, automate recurring bills, export ledger data to CSV, and visualize financial trends with a live **Light & Dark Mode** interface.
 
 ---
 
@@ -225,7 +225,7 @@ The React application will launch on **`http://localhost:3000`**.
 | `NODE_ENV` | Runtime environment (`development` | `production`) | `development` |
 | `PORT` | Port for the Express API server | `4000` |
 | `CLIENT_URL` | Allowed CORS origin for the frontend | `http://localhost:3000` |
-| `MONGO_URI` | MongoDB connection string | `mongodb+srv://<user>:<pass>@cluster.mongodb.net/vaulta` |
+| `MONGO_URI` | MongoDB connection string | `mongodb+srv://<user>:<pass>@cluster.mongodb.net/receipts!` |
 | `REDIS_URL` | Redis connection string | `redis://localhost:6379` |
 | `JWT_SECRET` | Cryptographic secret for signing JWTs | `replace_with_strong_random_secret` |
 | `JWT_EXPIRE` | JWT expiration timeframe | `30d` |
