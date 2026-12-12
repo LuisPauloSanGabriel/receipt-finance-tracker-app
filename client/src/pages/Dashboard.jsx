@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { getDashboardSummaryApi } from '../api/dashboardApi';
-import { getBudgetsApi } from '../api/budgetApi';
+import { getBudgetsApi } from '../api/budgetApi.js';
 import { useAuth } from '../context/AuthContext';
 import { useAlert } from '../hooks/useAlert';
 import { formatCurrency, formatDate } from '../utils/formatters';

@@ -6,7 +6,7 @@ export const getBudgetsApi = async (month, year) => {
   });
   return response.data;
 };
- 
+
 export const upsertBudgetApi = async (budgetData) => {
   const response = await axiosInstance.post('/budgets', budgetData);
   return response.data;

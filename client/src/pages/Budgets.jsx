@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { getBudgetsApi, upsertBudgetApi, deleteBudgetApi } from '../api/budgetApi';
+import { getBudgetsApi, upsertBudgetApi, deleteBudgetApi } from '../api/budgetApi.js';
 import { getCategoriesApi } from '../api/transactionApi';
 import { useAuth } from '../context/AuthContext';
 import { useAlert } from '../hooks/useAlert';
